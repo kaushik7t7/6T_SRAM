@@ -396,5 +396,5 @@ Every cycle follows: Precharge (PC LOW) → Release (PC HIGH) → Write (WL + Wr
 **Kaushik T**
 B.E. Electronics and Communication Engineering (Graduating 2029)
 Chennai Institute of Technology, Kundrathur, Chennai
-GitHub: [@Raghul-2025](https://github.com/Raghul-2025)
-Email: kaushik7t7@gmail.com
+GitHub: [@kaushik7t7](https://github.com/kaushik7t7)
+Email: kaushik3045c@gmail.com
